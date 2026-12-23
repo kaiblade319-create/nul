@@ -1,0 +1,5 @@
+# Replace https://YOUR_DOMAIN with your final production domain before launch
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR_DOMAIN/sitemap.xml

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0A12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0B0A12"/>
+  <rect width="1200" height="630" fill="url(#bgGlow)"/>
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200"/>
+    <path d="M150 0v630M300 0v630M450 0v630M600 0v630M750 0v630M900 0v630M1050 0v630"/>
+  </g>
+  <rect x="72" y="72" width="44" height="44" rx="10" fill="#141322" stroke="rgba(158,134,255,0.5)" stroke-width="2"/>
+  <rect x="83" y="83" width="4.5" height="22" rx="1" fill="#FFFFFF"/>
+  <rect x="100.5" y="83" width="4.5" height="22" rx="1" fill="#FFFFFF"/>
+  <path d="M85.5 85L102.5 103" stroke="#9E86FF" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="94" cy="94" r="3" fill="#2DD4BF"/>
+  <text x="132" y="102" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600">Neluvi</text>
+  <text x="72" y="210" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="18" letter-spacing="3">ENTERPRISE AI SOFTWARE DELIVERY</text>
+  <text x="72" y="305" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="82" font-weight="600">
+    Neluvi SDLC <tspan fill="#9E86FF" font-family="Georgia, serif" font-style="italic" font-weight="400" font-size="86">Studio</tspan>
+  </text>
+  <text x="72" y="375" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="28">Turn business ideas into tested, secure, cloud-ready</text>
+  <text x="72" y="416" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="28">software in 3–4 weeks instead of 12.</text>
+  <line x1="72" y1="485" x2="1128" y2="485" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <text x="72" y="542" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="600">15 Agents</text>
+  <text x="315" y="542" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="600">21 Stages</text>
+  <text x="558" y="542" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="38" font-weight="600">4,294+ Tests</text>
+  <text x="860" y="542" fill="#2DD4BF" font-family="system-ui, sans-serif" font-size="38" font-weight="600">9 Compliance</text>
+</svg>

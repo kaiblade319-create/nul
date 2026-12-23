@@ -1,0 +1,6 @@
+{
+  "name": "Neluvi SDLC Studio",
+  "description": "A modular 15-agent AI platform that compresses enterprise software delivery from 12 weeks to 3–4 weeks with audit-ready traceability, HITL gates, and multi-cloud deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
